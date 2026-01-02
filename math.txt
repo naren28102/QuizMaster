@@ -1,0 +1,5 @@
+What is 12 x 8?|96|108|86|112|0
+What is the square root of 144?|10|11|12|14|2
+What is 15% of 200?|25|30|35|40|1
+What is the value of π (approx)?|2.14|3.14|3.41|4.13|1
+Solve: 7 + 6 x 2|26|19|20|17|2

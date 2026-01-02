@@ -1,0 +1,5 @@
+What is the chemical symbol for water?|H2O|CO2|NaCl|O2|0
+What planet is known as the Red Planet?|Earth|Mars|Jupiter|Venus|1
+Who developed the theory of relativity?|Newton|Einstein|Tesla|Galileo|1
+Which gas do plants absorb from the atmosphere?|Oxygen|Carbon Dioxide|Nitrogen|Helium|1
+What is the speed of light?|3x10^8 m/s|3x10^6 m/s|3x10^5 km/s|3x10^3 m/s|0
